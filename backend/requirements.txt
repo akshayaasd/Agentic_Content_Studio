@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+agno
+groq
+ddgs
+google-generativeai
+google-genai
+python-dotenv
+sqlalchemy
+aiosqlite
+greenlet
+python-multipart
+requests
+edge-tts
+httpx
+sse-starlette
+pydantic-settings
