@@ -150,7 +150,7 @@ export default function Studio() {
         showToast('Generation cancelled.', 'error')
       } else {
         console.error('Generation error:', err)
-        showToast('Generation failed. Is the backend running?', 'error')
+        showToast('Generation failed. Please try again later.', 'error')
       }
     } finally {
       setLoading(false)

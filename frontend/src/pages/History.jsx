@@ -22,7 +22,7 @@ export default function History() {
       setItems(res.data?.items || [])
     } catch (err) {
       console.error(err)
-      setError('Failed to load history. Is the backend running?')
+      setError('Unable to load history at this time. Please try again later.')
     } finally {
       setLoading(false)
     }
