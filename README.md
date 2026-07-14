@@ -65,8 +65,14 @@ pip install -r requirements.txt
 ### Step 4 — Run Backend
 
 ```bash
-# From the Agentic_Content_Studio/ root directory
-uvicorn backend.main:app --reload --port 8000
+# Terminal 1 — Backend:
+# Run from the project root directory
+cd /Users/akshayaa.s/my_works/Agentic_Content_Studio
+python3 -m uvicorn backend.main:app --reload --port 8000
+
+# OR, if you are inside the backend folder:
+# cd backend
+# python3 -m uvicorn main:app --reload --port 8000
 ```
 
 API will be live at `http://localhost:8000`
